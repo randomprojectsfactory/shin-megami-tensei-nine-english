@@ -34,4 +34,6 @@ These scenes were captured in xemu at the original 640 × 480 resolution.
 
 If a line sounds wrong or runs outside its box, please include the chapter, location, and the words you saw. A photo is especially helpful for a layout issue. Let us know whether you were playing on a console or an emulator. [Report an issue](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/issues/new/choose)
 
-[Credits](CREDITS.md) · [Rights and licensing](NOTICE.md)
+## License
+
+You may share the team’s original contributions for free with credit. Shared adaptations must use the same license and identify their changes. Commercial use is limited to the verified-rightsholder exception, and AI training requires separate written permission. [Project license](LICENSE.MD) · [Third-party notices](NOTICE.md) · [Credits](CREDITS.md)
