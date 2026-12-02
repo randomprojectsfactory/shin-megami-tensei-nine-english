@@ -2,6 +2,9 @@
 
 An unofficial English patch for the Japanese original Xbox game. Release candidate 1 covers story and NPC dialogue, demon negotiations, items, menus and the hacking interface. Across both protagonist routes, **100% of the main-script entries that originally contained Japanese text are localized**. We welcome corrections before the final release.
 
+> [!WARNING]
+> **Desktop xemu compatibility:** A full playthrough is unverified. Players have reported graphics problems and a fusion loading hang on xemu 0.8.139, the latest release as of December 2, 2026. See the [emulation compatibility notes](EMULATION.md) for known issues, Android setup and how to report a problem.
+
 ## Play RC1
 
 You’ll need a disc image made from your own copy of the Japanese game. Download `SMT-NINE-English-RC1.xdelta` from the release, check that your source image matches the listed SHA-256, and apply the patch to create a separate English image. The guide includes the commands and the checksum for the finished image. [RC1 release](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/releases/tag/v1.0.0-rc.1) · [Patching instructions](PATCHING.md)
