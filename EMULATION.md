@@ -10,10 +10,10 @@ xemu lists NINE as **Playable**. The report behind that rating covers the first 
 
 ## HakuX on Android
 
-Use the latest official HakuX release (**1.3.0** at the time of writing). Add the patched XISO to your game library. Older setup guides may describe the previous emulator core. HakuX 1.0 introduced a new Xbox kernel implementation and Vulkan renderer. In 1.3, the separate **Dashboard** button accepts a user-supplied Xbox dashboard 5960 ZIP for dashboard and Xbox Live setup. Launch NINE from its game entry. [Official releases](https://github.com/rfandango/hakuX/releases/latest) · [Core change](https://github.com/rfandango/hakuX/releases/tag/v1.0.0) · [Dashboard setup](https://github.com/rfandango/hakuX/releases/tag/v1.3.0)
+Use the latest official HakuX release (**1.3.0** at the time of writing). Add the patched XISO to your game library. Older setup guides may describe the previous emulator core. HakuX 1.0 introduced a new Xbox kernel implementation and Vulkan renderer. In 1.3, the separate **Dashboard** button accepts a user-supplied Xbox dashboard 5960 ZIP for dashboard and Xbox Live setup. Launch NINE from its game entry. [Official releases](https://github.com/rfandango/hakuX/releases/latest) · [Core change](https://github.com/rfandango/hakuX/releases) · [Dashboard setup](https://github.com/rfandango/hakuX/releases/tag/v1.3.0)
 
 - **Qualcomm Adreno.** Our best results so far have been on the Snapdragon-based Retroid Pocket Nova using StevenMXZ’s **Turnip v27.0.0-R3** (release tag **v40**). In **Settings → GPU driver**, select the installed package or the system driver. Use a build that supports your GPU. [Tested Turnip release](https://github.com/StevenMXZ/Adreno-Tools-Drivers/releases/tag/v40)
-- **PowerVR, Samsung Xclipse and Arm Mali/Immortalis.** Start with the system driver. HakuX describes support for these GPU families as experimental. If you try a different driver, check that its publisher explicitly supports your GPU and HakuX version. Turnip is for Adreno. [HakuX GPU and driver support](https://github.com/rfandango/hakuX/releases/tag/v1.1.0)
+- **PowerVR, Samsung Xclipse and Arm Mali/Immortalis.** Start with the system driver. HakuX describes support for these GPU families as experimental. If you try a different driver, check that its publisher explicitly supports your GPU and HakuX version. Turnip is for Adreno. Do not use on Mali. [HakuX GPU and driver support](https://github.com/rfandango/hakuX/releases)
 
 ## Reporting a problem
 
