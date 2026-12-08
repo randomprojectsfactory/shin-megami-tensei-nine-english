@@ -1,8 +1,12 @@
-# RC1 testing
+# RC2 testing
 
 ## What the coverage percentage counts
 
 The 86 main-script files in RC1 contain 394,232 entries whose Japanese source includes kana or kanji. Of these, **394,232** are localized, giving **100%**. Both protagonist routes are included, so a line stored for both routes counts twice. Menus stored in the executable, the separate hacking text pack, and lettering embedded in artwork fall outside this calculation. Gameplay testing is reported separately below.
+
+## RC2 checks
+
+Applying the standalone RC2 patch to the supported Japanese XISO reproduced the intended English image byte for byte. On an original Xbox, the tester confirmed the five-letter surname in play, the restored conversation log and its lower scroll boundary, the chapter-end Load label, and the expanding yellow choice box.
 
 ## Gameplay testing
 

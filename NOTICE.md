@@ -2,7 +2,7 @@
 
 *Shin Megami Tensei NINE* is an Atlus game developed with Nextech and other credited partners. The original Japanese script, game code, characters, artwork, audio and game content visible in screenshots belong to their respective rights holders. Xbox names, marks, BIOS and firmware likewise remain with their respective owners. This is an unofficial fan translation.
 
-The [project license](LICENSE.MD) covers original contributions to the English localization, patch implementation and documentation only to the extent their authors own and can license those contributions. It applies to those contributions in the RC1 patch as well as in this repository. Distributing the patch does not grant permission to distribute the game or a patched disc image.
+The [project license](LICENSE.MD) covers original contributions to the English localization, patch implementation and documentation only to the extent their authors own and can license those contributions. It applies to those contributions in the English patch as well as in this repository. Distributing the patch does not grant permission to distribute the game or a patched disc image.
 
 Alexander Hollins’s independent English script was consulted as a reference. MrRichard999’s earlier proof of concept was used for comparison. Their work and any separately authored material retain their own rights. RayCharlizard’s `smt-nine-tools` and the other third-party tools and libraries retain their own terms. The [credits](CREDITS.md) identify the authors, projects and upstream sources.
 

@@ -1,18 +1,18 @@
 {
-  "version": "RC1",
+  "version": "RC2",
   "source": {
     "filename": "Shin Megami Tensei - Nine (Japan).xiso.iso",
     "bytes": 2188050432,
     "sha256": "9f040606b4af02a9d8a32d3d0175da189f3556b0c2541d953a39c69bca8c2521"
   },
   "patch": {
-    "filename": "SMT-NINE-English-RC1.xdelta",
-    "bytes": 9208112,
-    "sha256": "fe634b19edfb9bf1a7de6ee343116642cc8412704c8d66ece48f3252ccb6f2c6"
+    "filename": "SMT-NINE-English-RC2.xdelta",
+    "bytes": 9217403,
+    "sha256": "4eca786539131f2633e9fe3c48ffc2c1971c92909b8f2c018d6d116ddb37e8b9"
   },
   "output": {
     "filename": "Shin Megami Tensei - NINE (Japan) T-En.xiso.iso",
     "bytes": 2204762112,
-    "sha256": "3629fcb2df57310db3051e43a9e7c254d0849c7ccd532addef4a235f90bb8a56"
+    "sha256": "656f7388482dfb2ea6875593893c11dda3f0b626b0d06b0aacf8d492a04b1cc1"
   }
 }

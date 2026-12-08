@@ -1,21 +1,25 @@
 # Shin Megami Tensei NINE — English translation
 
-An unofficial English patch for the Japanese original Xbox game. Release candidate 1 covers story and NPC dialogue, demon negotiations, items, menus and the hacking interface. Across both protagonist routes, **100% of the main-script entries that originally contained Japanese text are localized**. We welcome corrections before the final release.
+An unofficial English patch for the Japanese original Xbox game. Release candidate 2 covers story and NPC dialogue, demon negotiations, items, menus and the hacking interface. Across both protagonist routes, **100% of the main-script entries that originally contained Japanese text are localized**. We welcome corrections before the final release.
 
 > [!WARNING]
 > **Desktop xemu compatibility:** A full playthrough is unverified. Players have reported graphics problems and a fusion loading hang on xemu 0.8.139, the latest release as of December 2, 2026. See the [emulation compatibility notes](EMULATION.md) for known issues, Android setup and how to report a problem.
 
-## Play RC1
+<a id="play-rc1"></a>
 
-You’ll need a disc image made from your own copy of the Japanese game. Download `SMT-NINE-English-RC1.xdelta` from the release, check that your source image matches the listed SHA-256, and apply the patch to create a separate English image. The guide includes the commands and the checksum for the finished image. [RC1 release](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/releases/tag/v1.0.0-rc.1) · [Patching instructions](PATCHING.md)
+## Play RC2
+
+RC2 includes both earlier hotfixes. You can enter the full name **Azuma Kei**, read recent conversations under **NAVI → View log**, and play with more memory available after startup.
+
+You’ll need a disc image made from your own copy of the Japanese game. Download `SMT-NINE-English-RC2.xdelta` from the release, check that your source image matches the listed SHA-256, and apply the patch to create a separate English image. The guide includes the commands and the checksum for the finished image. [RC2 release](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/releases/tag/v1.0.0-rc.2) · [Patching instructions](PATCHING.md)
 
 ### Checksums
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
 | Japanese source XISO | 2,188,050,432 | `9f040606b4af02a9d8a32d3d0175da189f3556b0c2541d953a39c69bca8c2521` |
-| RC1 patch | 9,208,112 | `fe634b19edfb9bf1a7de6ee343116642cc8412704c8d66ece48f3252ccb6f2c6` |
-| English RC1 XISO | 2,204,762,112 | `3629fcb2df57310db3051e43a9e7c254d0849c7ccd532addef4a235f90bb8a56` |
+| RC2 patch | 9,217,403 | `4eca786539131f2633e9fe3c48ffc2c1971c92909b8f2c018d6d116ddb37e8b9` |
+| English RC2 XISO | 2,204,762,112 | `656f7388482dfb2ea6875593893c11dda3f0b626b0d06b0aacf8d492a04b1cc1` |
 
 [Downloadable checksums](SHA256SUMS.txt)
 
