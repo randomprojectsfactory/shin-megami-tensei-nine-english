@@ -1,3 +1,4 @@
-4eca786539131f2633e9fe3c48ffc2c1971c92909b8f2c018d6d116ddb37e8b9  SMT-NINE-English-RC2.xdelta
+61729d907700fbd5d2ee048c3bbc8b6d09daed1fda2c526e92b5c31719b4be7d  SMT-NINE-English-RC3.xdelta
 9f040606b4af02a9d8a32d3d0175da189f3556b0c2541d953a39c69bca8c2521  Shin Megami Tensei - Nine (Japan).xiso.iso
-656f7388482dfb2ea6875593893c11dda3f0b626b0d06b0aacf8d492a04b1cc1  Shin Megami Tensei - NINE (Japan) T-En.xiso.iso
+f30c8dc6eefcf7811afb4a30c792737bb77b2de5418c68419b2eea1e43ec1961  Shin Megami Tensei - NINE (Japan) T-En.xiso.iso
+206a55b300bd826126d174773da111d32b79816ec87cc0159642ecbba238f06a  SMT-NINE-English-RC3-Licensing.zip

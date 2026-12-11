@@ -6,7 +6,11 @@ The Japanese script is the basis for the English text. Two native English-speaki
 
 If someone sends you to the **Cathedral of Shadows**, look for **Fusion Hall** on the map. Both names refer to the same demon-fusion service. The map’s service label is too narrow for the full series name, and *Cathedral* alone refers to a different destination in Shinagawa.
 
-Some demon and location names use shorter forms or lighter punctuation where a menu reserves a single line. For example, the spaces in **Jack o' Lantern** leave more room before the level or HP column while keeping the full name.
+### Demon names
+
+The game’s font gives hyphens more room than spaces. At normal size, **Ame no Uzume** is 24 pixels narrower than **Ame-no-Uzume**. We use spaces consistently in names such as **Yamata no Orochi** and **Jack o' Lantern**. **Susanoo** stays one word and keeps both o’s from スサノオ.
+
+**Onamuchi** follows NINE’s オオナムチ. The initial long vowel is written with a single O in this patch. **Oonamuchi** is another romanization of the same name. We use **Cerberus** throughout the roster and dialogue. **Jeanne d'Arc** is the demon’s name, and **Jeanne’s Banner** is the item name.
 
 ## Dialogue and page breaks
 
@@ -18,6 +22,6 @@ CLOVER calls its first skin colour **モンキーイエロー** (*monkī ierō*)
 
 ## Alice’s dialogue · アリスの台詞
 
-A few optional demon conversations feature young characters joking about grown-up subjects. In Alice’s English dialogue, we deliberately kept the innuendo mild to suit her playful voice and the tone of the rest of the game. When she bites her thumbnail and strikes a pose, for instance, she “puts on her thinking face.”
+We revisited the lines we had softened in earlier English releases. When Alice bites her thumbnail, the Japanese describes her striking a pose. RC3 reads “Alice bites her thumbnail and strikes a dramatic pose!” Her later line repeats the gesture, so the callback works in English too.
 
-一部の悪魔との会話には、幼い登場人物が大人びた冗談を口にする場面があります。アリスの台詞は、おどけた口調を生かしつつ、英語版全体の雰囲気になじむよう、あえて表現を和らげています。たとえば、親指の爪をかんで「悩ましげなポーズ」をとる場面では、考え込んだふりをする仕草として訳しました。
+以前の英訳で表現を和らげていたアリスの会話を、日本語の原文に照らして見直しました。親指の爪をかむ場面では、原文の「ポーズ」を英訳にも反映しました。後の台詞でも同じ仕草を繰り返し、二つの場面のつながりが伝わるようにしています。

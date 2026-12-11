@@ -1,10 +1,22 @@
-# RC2 testing
+# RC3 testing
 
 ## What the coverage percentage counts
 
 The 86 main-script files in RC1 contain 394,232 entries whose Japanese source includes kana or kanji. Of these, **394,232** are localized, giving **100%**. Both protagonist routes are included, so a line stored for both routes counts twice. Menus stored in the executable, the separate hacking text pack, and lettering embedded in artwork fall outside this calculation. Gameplay testing is reported separately below.
 
-## RC2 checks
+## RC3 checks
+
+Applying the public-format xdelta to the supported Japanese XISO reproduced the intended RC3 disc byte for byte. All 3,515 files matched the release inventory, including all 71 files changed since RC2.
+
+On an original Xbox, we checked both battle overlays, found **Metal Ring** in the Demon World tavern weapon shop, and completed the city terminal round trip as **Azuma Kei**. After the home dialogue, Dive returned control in Idea Space. A save made to a spare slot loaded after a cold boot.
+
+Offline, we checked all 207 distinct roster names at the battle overlays’ original 18-pixel size. Both the demon Status panel and the Healing Shop have room for the full names. Some compact lists still use narrower lettering where the level or HP value occupies the next column.
+
+All five captioned endings decoded at the original dimensions and timing, and the audio matched the source. A CRT playback check of the final captions is still pending. The executable preloads the same 13.91 MiB as RC2.
+
+Two earlier emulator reports remain open. Reports from RC3 on the affected setups would help. [Shinjuku fusion](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/issues/2) · [Kichijoji Mall](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/issues/4)
+
+## Earlier RC2 checks
 
 Applying the standalone RC2 patch to the supported Japanese XISO reproduced the intended English image byte for byte. On an original Xbox, the tester confirmed the five-letter surname in play, the restored conversation log and its lower scroll boundary, the chapter-end Load label, and the expanding yellow choice box.
 
