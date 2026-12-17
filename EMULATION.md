@@ -2,6 +2,14 @@
 
 We tested the English patch on an original Japanese Xbox and on Android with a Retroid Pocket Nova. Emulator results vary with the device, emulator version and graphics driver. Version information was checked on December 2, 2026.
 
+## Native Windows alternative to xemu
+
+If you’re running into issues with xemu on Windows, we recommend trying [SMT NINE Recomp](https://github.com/gymzatan/smt-nine-recomp) by gymzatan. It runs the game natively on 64-bit Windows 10 and 11 and supports our RC3 patch [starting with v0.2.0](https://github.com/gymzatan/smt-nine-recomp/issues/6#issuecomment-7790641528).
+
+You’ll need your own Japanese game disc image. You can add English during the [first build](https://github.com/gymzatan/smt-nine-recomp#first-installation) or open **Config → Import / update language…** in an existing local build. Choose **English**, select the RC3 patch and matching Japanese XISO, then save and restart. You can also import a verified RC3 ISO.
+
+For problems specific to the Windows port, see the [Recomp issue tracker](https://github.com/gymzatan/smt-nine-recomp/issues).
+
 ## xemu and other desktop emulators
 
 We can’t guarantee a full playthrough on desktop emulators. On xemu, players may encounter slowdowns, looping video, broken animations, audio problems and loading hangs. Players have reported a hang during demon fusion on **0.8.139**, and a freeze at the first save terminal on **0.8.136**. The save reporter successfully saved at the same terminal in the Japanese game, and the first-save fix from RC2 carries forward into RC3. Please include your patch version when reporting a recurrence. [Desktop release](https://github.com/xemu-project/xemu/releases/tag/v0.8.139) · [Fusion report](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/issues/2) · [Save report](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/issues/1)
