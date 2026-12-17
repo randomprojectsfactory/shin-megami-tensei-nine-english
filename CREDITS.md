@@ -18,3 +18,7 @@ Thanks to the original *Shin Megami Tensei NINE* development team at Atlus, Next
 - The **Cxbx-Reloaded** project’s Xbox texture-format definitions helped identify interface artwork. **Pillow** and **NumPy** were used to examine the textures. [Cxbx-Reloaded](https://github.com/Cxbx-Reloaded/Cxbx-Reloaded) · [Pillow](https://python-pillow.org/) · [NumPy](https://numpy.org/)
 
 Thanks also to the **xemu** and **HakuX** developers for the emulators used during testing. [xemu](https://xemu.app/) · [HakuX by rfandango](https://github.com/rfandango/hakuX)
+
+## PC recompilation
+
+Many thanks to [gymzatan](https://github.com/gymzatan) and the [SMT NINE Recomp](https://github.com/gymzatan/smt-nine-recomp) contributors for bringing our English translation to Windows. [English patch support](https://github.com/gymzatan/smt-nine-recomp/issues/6#issuecomment-7790641528) began with v0.2.0.
