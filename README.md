@@ -2,6 +2,11 @@
 
 An unofficial English patch for the Japanese original Xbox game. Release candidate 3 covers story and NPC dialogue, demon negotiations, items, menus and the hacking interface. Across both protagonist routes, **100% of the main-script entries that originally contained Japanese text are localized**. We welcome corrections before the final release.
 
+> [!TIP]
+> **Playing on Windows?** We recommend trying gymzatan’s [SMT NINE Recomp](https://github.com/gymzatan/smt-nine-recomp) as a native alternative to xemu. It supports our English RC3 patch from v0.2.0 onward. [How to set up English](EMULATION.md#native-windows-alternative-to-xemu)
+
+<!-- -->
+
 > [!WARNING]
 > **Desktop xemu compatibility:** A full playthrough is unverified. Players have reported graphics problems and a fusion loading hang on xemu 0.8.139, the latest release as of December 2, 2026. See the [emulation compatibility notes](EMULATION.md) for known issues, Android setup and how to report a problem.
 
