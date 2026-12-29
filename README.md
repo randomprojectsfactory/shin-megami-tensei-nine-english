@@ -1,6 +1,8 @@
 # Shin Megami Tensei NINE — English translation
 
-An unofficial English patch for the Japanese original Xbox game. Release candidate 3 covers story and NPC dialogue, demon negotiations, items, menus and the hacking interface. Across both protagonist routes, **100% of the main-script entries that originally contained Japanese text are localized**. We welcome corrections before the final release.
+An unofficial English patch for the Japanese original Xbox game. Version 1.0.0 covers story and NPC dialogue, demon negotiations, items, menus and the hacking interface. Across both protagonist routes, **100% of the main-script entries that originally contained Japanese text are localized**.
+
+**Already playing RC3?** You have the final build. There’s no need to patch again or start a new save.
 
 > [!TIP]
 > **Playing on Windows?** We recommend trying gymzatan’s [SMT NINE Recomp](https://github.com/gymzatan/smt-nine-recomp) as a native alternative to xemu. It supports our English RC3 patch from v0.2.0 onward. [How to set up English](EMULATION.md#native-windows-alternative-to-xemu)
@@ -8,16 +10,18 @@ An unofficial English patch for the Japanese original Xbox game. Release candida
 <!-- -->
 
 > [!WARNING]
-> **Desktop xemu compatibility:** A full playthrough is unverified. Players have reported graphics problems and a fusion loading hang on xemu 0.8.139, the latest release as of December 2, 2026. See the [emulation compatibility notes](EMULATION.md) for known issues, Android setup and how to report a problem.
+> **Desktop xemu compatibility:** A full playthrough is unverified. Players have reported graphics problems and a fusion loading hang on xemu 0.8.139. Xbox 360 playback through XeFu is currently unsupported. See the [emulation compatibility notes](EMULATION.md) for known issues, Android setup and how to report a problem.
 
 <a id="play-rc1"></a>
 <a id="play-rc2"></a>
 
-## Play RC3
+<a id="play-rc3"></a>
 
-RC3 revisits Alice’s optional negotiations against the original Japanese, adds English captions to the five ending movies, and uses the revised demon names in dialogue and battle. It carries forward the RC2 fixes, including the five-letter surname in **Azuma Kei** and **NAVI → View log**. [Changelog](CHANGELOG.md)
+## Play in English
 
-You’ll need a disc image made from your own copy of the Japanese game. Download `SMT-NINE-English-RC3.xdelta` from the release, check that your source image matches the listed SHA-256, and apply the patch to create a separate English image. The guide includes the commands and the checksum for the finished image. [RC3 release](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/releases/tag/v1.0.0-rc.3) · [Patching instructions](PATCHING.md)
+All five ending movies include English captions. [Changelog](CHANGELOG.md)
+
+You’ll need a disc image made from your own copy of the Japanese game. Download `SMT-NINE-English-RC3.xdelta` from the release, check that your source image matches the listed SHA-256, and apply the patch to create a separate English image. The guide includes the commands and the checksum for the finished image. [Download the patch](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/releases/latest) · [Patching instructions](PATCHING.md)
 
 ### Checksums
 
@@ -34,6 +38,8 @@ You’ll need a disc image made from your own copy of the Japanese game. Downloa
 Most conversations now wait for you to press **A**. Longer NPC messages use extra pages so the letters stay readable. Demon negotiation answers still fit on a single selectable row, and timed choices keep their countdown. Some menu and map labels use shorter names. [Translation notes](TRANSLATION-NOTES.md)
 
 The project has been playtested in HakuX on a Retroid Pocket Nova running Android and on a softmodded Japanese Xbox, including from a burned DVD. A faint border can appear at the edge of the picture on either setup. It’s also visible in the original Japanese game. [Testing and known limitations](TESTING.md)
+
+**Manual battle commands.** If the game freezes after you confirm an attack, try selecting the move normally without pressing Right on the D-pad to recall a command. Auto also worked in our tests. [What we observed](TESTING.md#manual-battle-commands)
 
 ## Screenshots
 

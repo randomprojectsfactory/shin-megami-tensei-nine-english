@@ -1,10 +1,12 @@
-# Apply the RC3 English patch
+# Apply the English patch
 
-You need your own Japanese Xbox XISO, the RC3 patch, and a 64-bit copy of [xdelta3](https://github.com/jmacd/xdelta/releases). Download **SMT-NINE-English-RC3.xdelta** from the assets on the [RC3 release page](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/releases/tag/v1.0.0-rc.3). GitHub’s automatically generated source archives contain the repository documentation.
+**Already playing RC3?** You have the final build. There’s no need to patch again or start a new save. The download keeps its original RC3 filename so the existing checksums and commands still work.
+
+You need your own Japanese Xbox XISO, the RC3 patch, and a 64-bit copy of [xdelta3](https://github.com/jmacd/xdelta/releases). Download **SMT-NINE-English-RC3.xdelta** from the assets on the [release page](https://github.com/randomprojectsfactory/shin-megami-tensei-nine-english/releases/latest). GitHub’s automatically generated source archives contain the repository documentation.
 
 ## 1. Check your files
 
-If you played an earlier English release, start again from your original Japanese XISO. The patch expects one specific disc layout. A raw full-disc dump, another conversion, or an earlier English build can have the same game title and a different checksum. Compare your files against these SHA-256 values before patching.
+If you played RC1, a hotfix or RC2, start again from your original Japanese XISO. The patch expects one specific disc layout. A raw full-disc dump, another conversion, or an earlier English build can have the same game title and a different checksum. Compare your files against these SHA-256 values before patching.
 
 | File | Bytes | SHA-256 |
 | --- | ---: | --- |
